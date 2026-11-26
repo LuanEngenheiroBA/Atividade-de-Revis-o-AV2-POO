@@ -1,0 +1,15 @@
+package br.edu.unijorge.biblioteca.modelo;
+
+public abstract class ItemAcervo {
+    private String titulo;
+
+    public ItemAcervo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public abstract String descricao();
+}
